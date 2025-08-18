@@ -15,6 +15,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 
+// This is the main dashboard page for the task management application.
 export default function Dashboard() {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const { createTask, refreshTasks, tasks, deleteTask, toggleTaskComplete } =
